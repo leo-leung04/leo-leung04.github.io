@@ -232,15 +232,6 @@ body.sticky-bottom-footer {
       display: block;
       width: 100%;
     }
-
-    .profile-hover-image {
-      position: absolute;
-      inset: 0;
-      height: 100%;
-      object-fit: cover;
-      pointer-events: none;
-      opacity: 0;
-    }
   }
 
   .profile-palette-swatch {
@@ -321,18 +312,6 @@ body.sticky-bottom-footer {
 
   img {
     width: 80%;
-  }
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .profile-image-swap:hover {
-    figure {
-      opacity: 0;
-    }
-
-    .profile-hover-image.is-active {
-      opacity: 1;
-    }
   }
 }
 

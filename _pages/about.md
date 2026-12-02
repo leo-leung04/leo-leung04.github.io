@@ -7,11 +7,6 @@ subtitle: CS UG @ <a href='https://twin-cities.umn.edu/'>University of Minnesota
 profile:
   align: right
   image: person_photo_v2.jpg
-  hover_images:
-    - tea.webp
-    - mess.webp
-    - sun.webp
-    - cloud.webp
   image_circular: false # crops the image to make it circular
   # more_info: >
   #   <p>555 your office number</p>
