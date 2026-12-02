@@ -95,6 +95,11 @@
   <script>
     initTheme();
   </script>
+{% else %}
+  <!-- Dark mode disabled: theme.js is not loaded, so provide the helper other scripts expect -->
+  <script>
+    let determineComputedTheme = () => 'light';
+  </script>
 {% endif %}
 
 {% if page.map %}
