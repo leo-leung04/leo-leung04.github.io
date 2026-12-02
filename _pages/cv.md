@@ -2,7 +2,7 @@
 layout: none
 permalink: /cv/
 title: cv
-nav: true
+nav: false
 nav_order: 10
 redirect: /assets/pdf/Jingcheng_Liang_research_CV.pdf
 ---

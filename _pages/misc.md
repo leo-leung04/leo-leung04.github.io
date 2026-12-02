@@ -82,7 +82,7 @@ albums:
 <div class="row mt-3">
   {% for photo in album.photos %}
   <div class="col-sm-6 col-lg-4 mt-3">
-    {% include figure.liquid path=photo.path caption=photo.caption sizes=photo_sizes %}
+    {% include figure.liquid path=photo.path caption=photo.caption sizes=photo_sizes zoomable=true %}
   </div>
   {% endfor %}
 </div>
