@@ -50,6 +50,14 @@
         }
       }
 
+      // Shown when an entry has no preview image, so the thumbnail column isn't empty
+      // Faint empty tile shown when an entry has no preview image
+      .preview-placeholder {
+        aspect-ratio: 2.26 / 1;
+        background-color: var(--global-divider-color);
+        opacity: 0.35;
+      }
+
       .abbr {
         margin-bottom: 0.5rem;
 

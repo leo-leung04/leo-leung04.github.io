@@ -41,6 +41,8 @@
             alt=entry.preview
           %}
         {% endif %}
+      {% elsif entry.abbr == null %}
+        <div class="preview preview-placeholder rounded" aria-hidden="true"></div>
       {% endif %}
     </div>
   {% endif %}
