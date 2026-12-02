@@ -30,13 +30,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/misc/";
           },
-        },{id: "nav-cv",
-          title: "cv",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/cv/";
-          },
         },{id: "post-note-you-and-your-research-richard-hamming",
         
           title: '[note] you and your research - richard hamming <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
@@ -89,8 +82,11 @@ ninja.data = [{
             },},{id: "news-joined-minnesota-nlp-group-as-a-research-intern",
           title: 'Joined Minnesota NLP Group as a research intern.',
           description: "",
-          section: "News",},{id: "news-our-paper-was-accepted-to-findings-of-acl-2026",
-          title: 'Our paper was accepted to Findings of ACL 2026.',
+          section: "News",},{id: "news-our-paper-abstain-r1-was-accepted-to-findings-of-acl-2026",
+          title: 'Our paper Abstain-R1 was accepted to Findings of ACL 2026.',
+          description: "",
+          section: "News",},{id: "news-our-paper-turingspace-was-accepted-as-an-oral-presentation-at-gsr-vlm-aaai-2027",
+          title: 'Our paper TuringSpace was accepted as an oral presentation at GSR-VLM @ AAAI...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
