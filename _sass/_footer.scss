@@ -23,11 +23,13 @@ footer.fixed-bottom {
   }
 }
 
+// Quiet footer that sits at the end of the page (only seen after scrolling to the bottom)
 footer.sticky-bottom {
   border-top: 1px solid var(--global-divider-color);
-  padding-top: 40px;
-  padding-bottom: 40px;
-  font-size: 0.9rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
 
   .container {
     text-align: center;
