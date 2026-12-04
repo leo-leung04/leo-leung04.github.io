@@ -33,5 +33,13 @@ footer.sticky-bottom {
 
   .container {
     text-align: center;
+    color: var(--global-text-color-light);
+  }
+
+  // On wide screens the body is padded left for the side nav (see _navbar.scss);
+  // pull the footer back so its divider spans the full width, text stays aligned with content.
+  @media (min-width: 1100px) {
+    margin-left: -200px;
+    padding-left: 200px;
   }
 }
